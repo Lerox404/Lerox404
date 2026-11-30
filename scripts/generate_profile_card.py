@@ -181,7 +181,7 @@ base_rows = [
     ('Kernel', 'IT-Student / Developer'),
     ('IDE', os.getenv('IDE', 'VS Code, Linux Terminal')),
     ('', ''),
-    ('Languages.Programming', os.getenv('PROGRAMMING_LANGS', 'JavaScript, TypeScript, Python, SQL')),
+    ('Languages.Programming', os.getenv('PROGRAMMING_LANGS', 'JavaScript, TypeScript, Python, SQL, PHP')),
     ('Languages.Computer', os.getenv('COMPUTER_LANGS', 'HTML, CSS, Git')),
     ('Languages.Real', os.getenv('REAL_LANGS', 'German, English')),
     ('', ''),
