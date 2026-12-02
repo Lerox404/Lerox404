@@ -31,7 +31,7 @@ jobs:
           DISPLAY_NAME: Leon
           START_DATE: 2026-04-24
           IDE: VS Code, Linux Terminal
-          PROGRAMMING_LANGS: JavaScript, TypeScript, Python, SQL
+          PROGRAMMING_LANGS: JavaScript, TypeScript, Python, SQL, PHP
           COMPUTER_LANGS: HTML, CSS, Git
           REAL_LANGS: German, English
           HOBBIES_SOFTWARE: Web Projects, Programming Projects
